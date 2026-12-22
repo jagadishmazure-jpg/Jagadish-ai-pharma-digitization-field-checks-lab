@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jagadish-ai-pharma-digitization-field-checks-lab"
+version = "0.1.0"
+description = "Executable five-step digitization workflow, deterministic field checks, review gate, reference scoring, and supplier-certificate reliance checks on fictional NorthHarvest Biologics data. Offline, standard library only."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
